@@ -1,0 +1,1 @@
+Projeto realizado por Felipe Oliveira Cardoso e Marcos Rogério Pinheiro Sousa para disciplina de compiladores CET-058 do curso de ciências da computação ministrado pelo professor Mathias Brito.
