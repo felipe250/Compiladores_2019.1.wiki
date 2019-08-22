@@ -1,4 +1,4 @@
-Scanner (Analisador Léxico)
+# Scanner (Analisador Léxico)
 
 		Este módulo realiza o processo de fazer uma varredura caractere por caractere do programa 
         fonte submetido pelo usuário, traduzido em símbolos léxicos chamados tokens. Neste módulo 
