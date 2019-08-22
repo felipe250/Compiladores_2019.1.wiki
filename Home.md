@@ -85,4 +85,5 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 # Referências
 
 [C Programming Language](https://devdocs.io/c/)
+
 [GNU bison](https://pt.wikipedia.org/wiki/GNU_bison)
