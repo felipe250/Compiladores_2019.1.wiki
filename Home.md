@@ -10,15 +10,29 @@ Um compilador é um programa de sistema que traduz um programa descrito em uma l
 
 Este módulo realiza o processo de fazer uma varredura caractere por caractere do programa fonte submetido pelo usuário, traduzido em símbolos léxicos chamados tokens. Neste módulo são reconhecidos todas as palavras reservadas, constantes, identificadores e qualquer outra palavra que pertença à linguagem adotada e ignorando brancos e tabs.
 
-## Das especificações da linguagem escolhida para o projeto de compiladores.
+## Linguagem Escolhida
 
-A linguagem C foi a selecioanda, apesar de não conter na totalidade 
-as especificações da linguagem original.
+Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o inicio do curso e por isso, a sintaxe geral e o conhecimento sobre os possíveis erros que a linguagem pode gerar são mais naturais. É uma linguagem de alto nível, fortemente tipada e com suporte a programação estruturada.
 
-Segue o que foi selecionado para a parte inicial da monetagem do compilador, o analisador.
+## Definições da Linguagem
+
+### Tipos de Dados:
+
+* char	             - caractere
+* shor int           - inteiro curto
+* int	             - inteiro
+* unsigned int       - inteiro sem sinal
+* long int	     - inteiro longo
+* unsigned long int  - inteiro longo sem sinal
+* float	             - flutuante
+* double	     - flutuante duplos
+* long double	     - flutuante duplo longo
 
 1. Identificador alfanumérico: a - z, A - Z, 0 - 9
      expresso em: indentificador [_a-zA-Z][_a-zA-Z0-9]*
+
+* gggg
+* ffff
 
 
 2. Números Inteiros 0 - 9
