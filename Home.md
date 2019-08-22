@@ -31,9 +31,6 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 1. Identificador alfanumérico: a - z, A - Z, 0 - 9
      expresso em: indentificador [_a-zA-Z][_a-zA-Z0-9]*
 
-* gggg
-* ffff
-
 
 2. Números Inteiros 0 - 9
     expresso em: number_int [0-9]+ 
