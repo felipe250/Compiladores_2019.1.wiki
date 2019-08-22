@@ -1,11 +1,16 @@
+# Projeto Final Compiladores - CET-058
+
+Projeto realizado por Felipe Oliveira Cardoso e Marcos Rogério Pinheiro Sousa para disciplina de compiladores CET-058 do curso de ciências da computação ministrado pelo professor Mathias Brito.
+
+# Introdução
+
+Um compilador é um programa de sistema que traduz um programa descrito em uma linguagem de alto nível para um programa equivalente em código de máquina para um processador. Em geral, um compilador não produz diretamente o código de máquina mas sim um programa em linguagem simbólica (assembly) semanticamente equivalente ao programa em linguagem de alto nível. O programa em linguagem simbólica é então traduzido para o programa em linguagem de máquina através de montadores.
+
 # Scanner (Analisador Léxico)
 
-		Este módulo realiza o processo de fazer uma varredura caractere por caractere do programa 
-        fonte submetido pelo usuário, traduzido em símbolos léxicos chamados tokens. Neste módulo 
-        são reconhecidos todas as palavras reservadas, constantes, identificadores e qualquer outra 
-        palavra que pertença à linguagem adotada e ignorando brancos e tabs.
+Este módulo realiza o processo de fazer uma varredura caractere por caractere do programa fonte submetido pelo usuário, traduzido em símbolos léxicos chamados tokens. Neste módulo são reconhecidos todas as palavras reservadas, constantes, identificadores e qualquer outra palavra que pertença à linguagem adotada e ignorando brancos e tabs.
 
-Das especificações da linguagem escolhida para o projeto de compiladores.
+## Das especificações da linguagem escolhida para o projeto de compiladores.
 
 A linguagem C foi a selecioanda, apesar de não conter na totalidade 
 as especificações da linguagem original.
