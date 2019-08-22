@@ -84,5 +84,5 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 
 # Referências
 
-Fresh 2 Refresh/ c programming
-WikiLivros-Programar em C/Operadores
+[C Programming Language](https://devdocs.io/c/)
+[GNU bison](https://pt.wikipedia.org/wiki/GNU_bison)
