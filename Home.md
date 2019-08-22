@@ -46,19 +46,22 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 * double	     - flutuante duplos
 * long double	     - flutuante duplo longo
 
-1. Identificador alfanumérico: a - z, A - Z, 0 - 9
+### Identificador alfanumérico: a - z, A - Z, 0 - 9
+
      expresso em: indentificador [_a-zA-Z][_a-zA-Z0-9]*
 
 
-2. Números Inteiros 0 - 9
+### Números Inteiros 0 - 9
+
     expresso em: number_int [0-9]+ 
 
 
-3. Números de Ponto Flutuante 0 - 9 '.' 0 - 9
+### Números de Ponto Flutuante 0 - 9 '.' 0 - 9
+
     expresso em: number_float [0-9]+"."[0-9]+
 
 
-## Palavras reservadas:
+### Palavras reservadas:
     expresso em:    word_decision  'if'|'else'|'switch'|'case'|'default'
                     word_type      'int'|'float'|'char'|'double'|'long'
                     word_loop      'for'|'while'|'do'
@@ -67,13 +70,13 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
                     word_other     'volatile'|'union'|'sizeof'|'malloc'|'enum'|'continue'|'return'|'void'|'break'|'&'
 
 
-## Operadores Matemáticos e Relacionais e outros:
+### Operadores Matemáticos e Relacionais e outros:
     expresso em:    arithmetic_operators :   "-"|"+"|"*"|"/"|"%"
                     relational_operators :   '=='|'!='|'>'|'<'|'>='|'<='
                     logical_operators    :   '&&'|"||"|'!'
                     bitwise_operators    :   '&'|'|'|'^'|'~'|'>>'|'<<'
                     assignment_operators :   "="|"+="|"-="|"*="|"/="|"%="|"<<="|">>="|"&="|"^="|"|="
 
-## Colchetes e Chaves:
+### Colchetes e Chaves:
     expresso em: chave_col "["|"]"|"{"|"}"|"("|")"|"#"
 
