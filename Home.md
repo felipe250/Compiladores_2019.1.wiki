@@ -80,3 +80,9 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 ### Colchetes e Chaves:
     expresso em: chave_col "["|"]"|"{"|"}"|"("|")"|"#"
 
+# Analisador Sintático
+
+# Referências
+
+Fresh 2 Refresh/ c programming 
+WikiLivros-Programar em C/Operadores
