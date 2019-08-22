@@ -40,7 +40,7 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
     expresso em: number_float [0-9]+"."[0-9]+
 
 
-4. Palavras reservadas
+## Palavras reservadas:
     expresso em:    word_decision  'if'|'else'|'switch'|'case'|'default'
                     word_type      'int'|'float'|'char'|'double'|'long'
                     word_loop      'for'|'while'|'do'
@@ -49,14 +49,14 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
                     word_other     'volatile'|'union'|'sizeof'|'malloc'|'enum'|'continue'|'return'|'void'|'break'|'&'
 
 
-5. Operadores Matemáticos e Relacionais e outros
+## Operadores Matemáticos e Relacionais e outros:
     expresso em:    arithmetic_operators :   "-"|"+"|"*"|"/"|"%"
                     relational_operators :   '=='|'!='|'>'|'<'|'>='|'<='
                     logical_operators    :   '&&'|"||"|'!'
                     bitwise_operators    :   '&'|'|'|'^'|'~'|'>>'|'<<'
                     assignment_operators :   "="|"+="|"-="|"*="|"/="|"%="|"<<="|">>="|"&="|"^="|"|="
 
-6. Colchetes e Chaves
+## Colchetes e Chaves:
     expresso em: chave_col "["|"]"|"{"|"}"|"("|")"|"#"
 
 
